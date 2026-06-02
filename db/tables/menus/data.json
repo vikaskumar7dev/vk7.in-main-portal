@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "name": "Main Navigation",
+      "items": [
+        {
+          "id": "home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "blog",
+          "label": "Blog",
+          "href": "/blog"
+        }
+      ],
+      "id": "26715c0b-0af9-41da-859e-e36fadae879f",
+      "createdAt": "2026-03-27T19:52:18.178Z",
+      "updatedAt": "2026-03-27T19:52:18.178Z"
+    },
+    {
+      "name": "Main Navigation",
+      "items": [
+        {
+          "id": "home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "blog",
+          "label": "Blog",
+          "href": "/blog"
+        }
+      ],
+      "id": "1d4432b0-0860-4031-a77a-5117cf046838",
+      "createdAt": "2026-03-27T19:52:18.161Z",
+      "updatedAt": "2026-03-27T19:52:18.161Z"
+    },
+    {
+      "name": "Main Navigation",
+      "items": [
+        {
+          "id": "home",
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "id": "blog",
+          "label": "Blog",
+          "href": "/blog"
+        }
+      ],
+      "id": "28b8ca54-9fb4-424e-b38c-ec5dea1974b3",
+      "createdAt": "2026-03-27T19:52:18.139Z",
+      "updatedAt": "2026-03-27T19:52:18.139Z"
+    }
+  ]
+}

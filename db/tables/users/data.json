@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "username": "vikaskumar7dev",
+      "displayName": "Vikas Kumar",
+      "passwordHash": "e4b9161102a3bf0354e69e0df9552205:082e8282f2eedb110154e90aef77e027043a5733fc58d07887605b281c3718e6ded7febfb0dd4910ca8300b8333a747d068a87518a1aaf4bea409d9404bd19f0",
+      "role": "admin",
+      "isActive": true,
+      "id": "71748053-dbf8-474d-a86a-bafdd6ef1121",
+      "createdAt": "2026-03-27T19:52:18.089Z",
+      "updatedAt": "2026-03-27T19:52:18.089Z"
+    }
+  ]
+}
